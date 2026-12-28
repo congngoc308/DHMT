@@ -8,7 +8,7 @@ Mô hình 3D Thư viện Tạ Quang Bửu, Hồ Tiền và khuôn viên xung qua
 
 Ở Bách khoa có vài chuyện mình tiếc vì chưa kịp làm, như trộm xoài hay có gái theo. Project này là chỗ để mình làm nốt những chuyện đó, ít nhất là trong mô hình.
 
-Hiện mô hình mới có Thư viện Tạ Quang Bửu, Hồ Tiền và khuôn viên quanh đó, các khu khác chưa làm. Trong mô hình, bạn có thể đi bộ quanh thư viện, ném dép hái xoài và có gái theo. Nhân vật cũng đổi được giới tính và trang phục.
+Hiện mô hình mới có Thư viện Tạ Quang Bửu, Hồ Tiền và khuôn viên quanh đó, các khu khác chưa làm. Trong mô hình, bạn có thể đi bộ quanh thư viện, ném dép hái xoài, có gái theo, bơi ở Hồ Tiền và cưỡi cá chép. Nhân vật cũng đổi được giới tính và trang phục.
 
 Nếu bạn cũng có điều gì tiếc vì chưa kịp làm, hoặc từng sợ không dám làm, hãy gửi cho mình qua email **congvn308@gmail.com**. Mình sẽ hiện thực hóa nó trong mô hình.
 
@@ -22,6 +22,22 @@ Nếu bạn cũng có điều gì tiếc vì chưa kịp làm, hoặc từng s�
 | Tự đi bộ | Đổi giới tính và trang phục |
 | ![Hồ Tiền buổi sáng](anh/ho-tien-sang.jpg) | ![Hồ Tiền buổi tối](anh/ho-tien-toi.jpg) |
 | Hồ Tiền, buổi sáng | Hồ Tiền, buổi tối |
+
+## Hồ Tiền
+
+Trong chế độ **Tự đi bộ**, đi xuống Hồ Tiền là nhân vật bơi được.
+
+- **Bơi và lặn**: C để lặn (ngậm ống sậy để thở), bấm C lần nữa để ngoi lên. Space để phóng lên khỏi mặt nước.
+- **Cưỡi cá chép**: bơi lại gần cá chép rồi bấm E. Shift để cá phóng nhanh, Space để cá nhảy vọt qua vũ môn, E để xuống cá.
+- **Ném thia lia**: đứng trên bờ, bấm F để cầm dép, R để chuẩn bị ném, hạ tầm ngắm thấp rồi bấm chuột trái để ném là là mặt nước. Kỷ lục số lần nảy hiện ở góc trên bên phải.
+- **Buổi tối**: mặt hồ phản chiếu đèn đường, có đom đóm bay và các cặp đôi bên hồ. Số "bát cẩu lương" đã ăn cũng hiện ở góc trên bên phải.
+
+| | |
+|---|---|
+| ![Cưỡi cá chép trên Hồ Tiền](anh/ho-tien-cuoi-ca.jpg) | ![Cá chép nhảy vọt](anh/ho-tien-vu-mon.jpg) |
+| Cưỡi cá chép | Cá chép vượt vũ môn |
+| ![Lặn ngậm ống sậy](anh/ho-tien-lan.jpg) | ![Bơi ở Hồ Tiền buổi tối](anh/ho-tien-dem.jpg) |
+| Lặn | Bơi buổi tối |
 
 ## Cách chạy nhanh
 

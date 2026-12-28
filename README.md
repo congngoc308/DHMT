@@ -1,6 +1,6 @@
 # Thư viện Tạ Quang Bửu 3D
 
-Mô hình 3D Thư viện Tạ Quang Bửu và khuôn viên xung quanh, làm cho môn Đồ họa máy tính ở Đại học Bách khoa Hà Nội (HUST). Chạy trực tiếp trong trình duyệt.
+Mô hình 3D Thư viện Tạ Quang Bửu, Hồ Tiền và khuôn viên xung quanh, làm cho môn Đồ họa máy tính ở Đại học Bách khoa Hà Nội (HUST). Chạy trực tiếp trong trình duyệt.
 
 ![Toàn cảnh Thư viện Tạ Quang Bửu buổi tối](anh/toan-canh-toi.jpg)
 
@@ -8,7 +8,7 @@ Mô hình 3D Thư viện Tạ Quang Bửu và khuôn viên xung quanh, làm cho 
 
 Ở Bách khoa có vài chuyện mình tiếc vì chưa kịp làm, như trộm xoài hay có gái theo. Project này là chỗ để mình làm nốt những chuyện đó, ít nhất là trong mô hình.
 
-Hiện mô hình mới có Thư viện Tạ Quang Bửu và khuôn viên quanh đó, các khu khác chưa làm. Trong mô hình, bạn có thể đi bộ quanh thư viện, ném dép hái xoài và có gái theo. Nhân vật cũng đổi được giới tính và trang phục.
+Hiện mô hình mới có Thư viện Tạ Quang Bửu, Hồ Tiền và khuôn viên quanh đó, các khu khác chưa làm. Trong mô hình, bạn có thể đi bộ quanh thư viện, ném dép hái xoài và có gái theo. Nhân vật cũng đổi được giới tính và trang phục.
 
 Nếu bạn cũng có điều gì tiếc vì chưa kịp làm, hoặc từng sợ không dám làm, hãy gửi cho mình qua email **congvn308@gmail.com**. Mình sẽ hiện thực hóa nó trong mô hình.
 
@@ -20,6 +20,8 @@ Nếu bạn cũng có điều gì tiếc vì chưa kịp làm, hoặc từng s�
 | Mặt trước | Sân trước, buổi tối |
 | ![Đi bộ góc nhìn thứ ba](anh/di-bo.jpg) | ![Chọn đồng phục Bách khoa](anh/trang-phuc.jpg) |
 | Tự đi bộ | Đổi giới tính và trang phục |
+| ![Hồ Tiền buổi sáng](anh/ho-tien-sang.jpg) | ![Hồ Tiền buổi tối](anh/ho-tien-toi.jpg) |
+| Hồ Tiền, buổi sáng | Hồ Tiền, buổi tối |
 
 ## Cách chạy nhanh
 

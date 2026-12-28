@@ -2,7 +2,7 @@
 
 Mô hình 3D Thư viện Tạ Quang Bửu và khuôn viên xung quanh, làm cho môn Đồ họa máy tính ở Đại học Bách khoa Hà Nội (HUST). Chạy trực tiếp trong trình duyệt.
 
-![Toàn cảnh Thư viện Tạ Quang Bửu](anh/toan-canh.jpg)
+![Toàn cảnh Thư viện Tạ Quang Bửu buổi tối](anh/toan-canh.jpg)
 
 ## Câu chuyện
 

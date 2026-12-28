@@ -2,6 +2,8 @@
 
 Mô hình 3D Thư viện Tạ Quang Bửu và khuôn viên xung quanh, làm cho môn Đồ họa máy tính ở Đại học Bách khoa Hà Nội (HUST). Chạy trực tiếp trong trình duyệt.
 
+![Toàn cảnh Thư viện Tạ Quang Bửu](anh/toan-canh.jpg)
+
 ## Câu chuyện
 
 Ở Bách khoa có vài chuyện mình tiếc vì chưa kịp làm, như trộm xoài hay có gái theo. Project này là chỗ để mình làm nốt những chuyện đó, ít nhất là trong mô hình.
@@ -10,9 +12,20 @@ Hiện mô hình mới có Thư viện Tạ Quang Bửu và khuôn viên quanh �
 
 Nếu bạn cũng có điều gì tiếc vì chưa kịp làm, hoặc từng sợ không dám làm, hãy gửi cho mình qua email **congvn308@gmail.com**. Mình sẽ hiện thực hóa nó trong mô hình.
 
+## Hình ảnh
+
+| | |
+|---|---|
+| ![Mặt trước thư viện](anh/mat-truoc.jpg) | ![Sân trước buổi tối](anh/buoi-toi.jpg) |
+| Mặt trước | Sân trước, buổi tối |
+| ![Đi bộ góc nhìn thứ ba](anh/di-bo.jpg) | ![Chọn đồng phục Bách khoa](anh/trang-phuc.jpg) |
+| Tự đi bộ | Đổi giới tính và trang phục |
+
 ## Cách chạy nhanh
 
 Cần Chrome hoặc Edge. Nên bật tăng tốc phần cứng (Cài đặt → Hệ thống → "Sử dụng tăng tốc phần cứng") để trang dùng card đồ họa của máy.
+
+Laptop có hai card đồ họa thường để trình duyệt chạy bằng card tích hợp. Muốn dùng card rời, vào Cài đặt Windows → Hệ thống → Màn hình → Đồ họa, chọn Edge hoặc Chrome, đặt "Hiệu suất cao", rồi mở lại trình duyệt.
 
 **Windows (PowerShell):**
 
@@ -39,5 +52,6 @@ Không dùng git: tải mã nguồn dạng zip từ trang repo, giải nén, r�
 ## Cấu trúc
 
 - `index.html`: toàn bộ trang, đã gói sẵn giao diện, engine 3D, React và font. Không cần cài thêm gì, không cần build.
+- `anh/`: ảnh chụp mô hình dùng trong README.
 
 Tệp này xuất từ artifact "Thư viện Tạ Quang Bửu 3D" trên claude.ai. Muốn cập nhật, xuất lại bản HTML mới và thay `index.html`.

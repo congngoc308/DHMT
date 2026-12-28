@@ -1,6 +1,14 @@
 # Thư viện Tạ Quang Bửu 3D
 
-Mô hình 3D Thư viện Tạ Quang Bửu và khuôn viên xung quanh, chạy trực tiếp trong trình duyệt.
+Mô hình 3D Thư viện Tạ Quang Bửu và khuôn viên xung quanh, làm cho môn Đồ họa máy tính ở Đại học Bách khoa Hà Nội (HUST). Chạy trực tiếp trong trình duyệt.
+
+## Câu chuyện
+
+Ở Bách khoa có vài chuyện mình tiếc vì chưa kịp làm, như trộm xoài hay có gái theo. Project này là chỗ để mình làm nốt những chuyện đó, ít nhất là trong mô hình.
+
+Hiện mô hình mới có Thư viện Tạ Quang Bửu và khuôn viên quanh đó, các khu khác chưa làm. Trong mô hình, bạn có thể đi bộ quanh thư viện, ném dép hái xoài và có gái theo. Nhân vật cũng đổi được giới tính và trang phục.
+
+Nếu bạn cũng có điều gì tiếc vì chưa kịp làm, hoặc từng sợ không dám làm, hãy gửi cho mình qua email **congvn308@gmail.com**. Mình sẽ hiện thực hóa nó trong mô hình.
 
 ## Cách chạy nhanh
 
@@ -22,9 +30,11 @@ Không dùng git: tải mã nguồn dạng zip từ trang repo, giải nén, r�
 
 ## Điều khiển
 
-- Thanh dưới cùng: chọn góc nhìn, thời điểm trong ngày, và mức đồ họa (phím số 1–9 và 0 tương ứng).
+- Thanh dưới cùng: chọn góc nhìn, thời điểm trong ngày và mức đồ họa. Phím số 1–9 và 0 bấm nhanh các nút theo thứ tự.
 - Kéo chuột để xoay mô hình.
-- Chế độ **Tự đi bộ**: di chuyển bằng phím (xem gợi ý hiện ở góc phải màn hình), Shift để chạy, Space để nhảy, Alt để hiện chuột.
+- **Tự đi bộ**: di chuyển bằng phím (xem gợi ý ở góc phải màn hình), Shift để chạy, Space để nhảy, Alt để hiện chuột. Nút **Thứ nhất** và **Thứ ba** đổi góc nhìn người thứ nhất hoặc thứ ba.
+- **Trộm xoài**: F để cầm hoặc cất dép, R để chuẩn bị ném, chuột trái để ném. Hết dép thì bấm E khi màn hình gợi ý "Xin dép". Số xoài đã ăn hiện ở góc trên bên phải.
+- **Trang phục**: trong chế độ đi bộ, chọn nam hoặc nữ và một trong sáu bộ đồng phục Bách khoa (áo khoác, polo, thể dục, bomber, xanh trắng, lễ phục).
 
 ## Cấu trúc
 

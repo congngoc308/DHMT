@@ -27,11 +27,18 @@ Cần Chrome hoặc Edge. Nên bật tăng tốc phần cứng (Cài đặt → 
 
 Laptop có hai card đồ họa thường để trình duyệt chạy bằng card tích hợp. Muốn dùng card rời, vào Cài đặt Windows → Hệ thống → Màn hình → Đồ họa, chọn Edge hoặc Chrome, đặt "Hiệu suất cao", rồi mở lại trình duyệt.
 
-**Windows (Command Prompt):**
+**Windows, không cần cài gì (Command Prompt):**
 
-1. Máy cần có Git. Chưa có thì tải ở https://git-scm.com/download/win, cài với các lựa chọn mặc định.
-2. Bấm phím Windows, gõ `cmd`, nhấn Enter.
-3. Dán lần lượt từng dòng dưới đây, mỗi dòng nhấn Enter:
+1. Bấm phím Windows, gõ `cmd`, nhấn Enter.
+2. Dán dòng dưới đây rồi nhấn Enter:
+
+```bat
+cd /d %USERPROFILE%\Downloads && curl -L -o DHMT.zip https://github.com/congngoc308/DHMT/archive/refs/heads/main.zip && tar -xf DHMT.zip && start DHMT-main\index.html
+```
+
+Mô hình nằm trong thư mục `Downloads\DHMT-main`. Lần sau chỉ cần mở `index.html` trong thư mục đó. Muốn lấy bản mới nhất, chạy lại dòng lệnh trên.
+
+**Windows, dùng Git:** máy cần có Git (tải ở https://git-scm.com/download/win). Nếu cmd báo `'git' is not recognized`, nghĩa là máy chưa có Git: dùng cách trên. Có Git rồi thì dán lần lượt:
 
 ```bat
 cd /d %USERPROFILE%\Downloads
@@ -39,7 +46,7 @@ git clone https://github.com/congngoc308/DHMT.git
 start DHMT\index.html
 ```
 
-Mô hình nằm trong thư mục `Downloads\DHMT`. Lần sau chỉ cần mở `index.html` trong thư mục đó. Muốn lấy bản mới nhất, mở cmd và chạy `cd /d %USERPROFILE%\Downloads\DHMT` rồi `git pull`.
+Muốn lấy bản mới nhất, vào thư mục `Downloads\DHMT` và chạy `git pull`.
 
 Dùng PowerShell thì chạy: `git clone https://github.com/congngoc308/DHMT.git; start DHMT\index.html`
 
